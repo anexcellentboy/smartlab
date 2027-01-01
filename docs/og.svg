@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07120e"/>
+      <stop offset="1" stop-color="#0d2a23"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="10%" r="70%">
+      <stop offset="0" stop-color="#0f766e" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#0f766e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g opacity=".14" stroke="#fff" stroke-width="1">
+    <path d="M0 140h1200M0 280h1200M0 420h1200M0 560h1200"/>
+    <path d="M140 0v630M280 0v630M420 0v630M560 0v630M700 0v630M840 0v630M980 0v630M1120 0v630"/>
+  </g>
+  <g transform="translate(84 78)">
+    <rect width="66" height="66" rx="18" fill="#0f766e"/>
+    <path d="M24 16h18M26 16v15L14 52a5 5 0 0 0 4.3 7.5h29.4A5 5 0 0 0 52 52L40 31V16" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M21 42h24" stroke="#c9f25c" stroke-width="4" stroke-linecap="round"/>
+    <text x="88" y="32" fill="#fff" font-family="Inter, PingFang SC, sans-serif" font-size="30" font-weight="700">SmartLab</text>
+    <text x="88" y="56" fill="#9baea6" font-family="Inter, PingFang SC, sans-serif" font-size="17">智能实验教学系统 · v2.3.0</text>
+  </g>
+  <text x="84" y="318" fill="#fff" font-family="Inter, PingFang SC, sans-serif" font-size="64" font-weight="700">让每一张实验台，</text>
+  <text x="84" y="402" fill="#fff" font-family="Inter, PingFang SC, sans-serif" font-size="64" font-weight="700">都有一位 <tspan fill="#c9f25c">AI 助教</tspan></text>
+  <text x="84" y="474" fill="#b8c7c1" font-family="Inter, PingFang SC, sans-serif" font-size="24">10 fps 抽帧 · 实时查验点判定 · 危险红线联动 · 课后 AI 复盘</text>
+  <rect x="84" y="520" width="214" height="44" rx="22" fill="#c9f25c"/>
+  <text x="191" y="549" text-anchor="middle" fill="#07120e" font-family="Inter, PingFang SC, sans-serif" font-size="19" font-weight="700">局域网 · 单进程部署</text>
+  <text x="1116" y="566" text-anchor="end" fill="#7f9a91" font-family="JetBrains Mono, monospace" font-size="18">github.com/anexcellentboy/smartlab</text>
+</svg>
